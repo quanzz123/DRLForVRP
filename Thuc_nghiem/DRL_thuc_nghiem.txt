@@ -1,0 +1,71 @@
+python eval_heuristics_table2.py --method nn --cohort cohorts/cohort_50TW_small.pt
+python eval_heuristics_table2.py --method ni --cohort cohorts/cohort_50TW_small.pt
+python eval_heuristics_table2.py --method ri --cohort cohorts/cohort_50TW_small.pt
+
+
+python eval_table2_updated.py --checkpoint checkpoints/vrptw20_best.pt --cohort cohorts/cohort_20TW_small.pt --decode greedy --max_instances 50 --progress_every 10
+Checkpoint             : checkpoints/vrptw20_best.pt
+Cohort                 : cohorts/cohort_20TW_small.pt
+Problem                : vrptw
+Customers              : 20
+Instances              : 50
+Decode                 : greedy
+Beam size              : 1
+Average tour length    : 13.434999
+Success rate           : 1.0000
+Deadlock rate          : 0.0000
+Average vehicle count  : 8.4800
+Total time (sec)       : 4.5338
+Time / instance (ms)   : 90.6759
+================================================================================
+
+python eval_table2_updated.py --checkpoint checkpoints/vrptw20_best.pt --cohort cohorts/cohort_20TW_small.pt --decode beam --beam_size 10 --max_instances 50 --progress_every 5
+================================================================================
+Checkpoint             : checkpoints/vrptw20_best.pt
+Cohort                 : cohorts/cohort_20TW_small.pt
+Problem                : vrptw
+Customers              : 20
+Instances              : 50
+Decode                 : beam
+Beam size              : 10
+Average tour length    : 13.494247
+Success rate           : 1.0000
+Deadlock rate          : 0.0000
+Average vehicle count  : 8.7800
+Total time (sec)       : 307.9523
+Time / instance (ms)   : 6159.0452
+================================================================================
+
+python eval_table2_updated.py --checkpoint checkpoints/vrptw50_best.pt --cohort cohorts/cohort_50TW_small.pt --decode greedy --max_instances 50 --progress_every 10
+================================================================================
+Checkpoint             : checkpoints/vrptw50_best.pt
+Cohort                 : cohorts/cohort_50TW_small.pt
+Problem                : vrptw
+Customers              : 50
+Instances              : 50
+Decode                 : greedy
+Beam size              : 1
+Average tour length    : 27.539862
+Success rate           : 1.0000
+Deadlock rate          : 0.0000
+Average vehicle count  : 12.3600
+Total time (sec)       : 10.5211
+Time / instance (ms)   : 210.4221
+================================================================================
+
+python eval_table2_updated.py --checkpoint checkpoints/vrptw50_best.pt --cohort cohorts/cohort_50TW_small.pt --decode beam --beam_size 10 --max_instances 50 --progress_every 5
+================================================================================
+Checkpoint             : checkpoints/vrptw50_best.pt
+Cohort                 : cohorts/cohort_50TW_small.pt
+Problem                : vrptw
+Customers              : 50
+Instances              : 50
+Decode                 : beam
+Beam size              : 10
+Average tour length    : 30.652763
+Success rate           : 1.0000
+Deadlock rate          : 0.0000
+Average vehicle count  : 16.6800
+Total time (sec)       : 1085.5718
+Time / instance (ms)   : 21711.4356
+================================================================================

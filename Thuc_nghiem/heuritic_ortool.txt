@@ -1,0 +1,72 @@
+================================================================================
+Cohort                 : cohorts/cohort_20TW_small.pt
+Heuristic              : nn
+Instances              : 50
+Heuristic success rate : 1.0000
+OR-Tools success rate  : 1.0000
+Avg heuristic length   : 12.356202
+Avg OR-Tools length    : 8.439940
+Avg improvement        : 3.916262
+Total time (sec)       : 252.8011
+================================================================================ 
+
+================================================================================
+Cohort                 : cohorts/cohort_20TW_small.pt
+Heuristic              : ni
+Instances              : 50
+Heuristic success rate : 1.0000
+OR-Tools success rate  : 1.0000
+Avg heuristic length   : 12.210301
+Avg OR-Tools length    : 8.439940
+Avg improvement        : 3.770361
+Total time (sec)       : 258.6523
+================================================================================ 
+
+================================================================================     
+Cohort                 : cohorts/cohort_20TW_small.pt
+Heuristic              : ri
+Instances              : 50
+Heuristic success rate : 1.0000
+OR-Tools success rate  : 1.0000
+Avg heuristic length   : 12.101914
+Avg OR-Tools length    : 8.450060
+Avg improvement        : 3.651854
+Total time (sec)       : 369.1969
+================================================================================
+
+====================cohort50================================================
+================================================================================
+Cohort                 : cohorts/cohort_50TW_small.pt
+Heuristic              : nn
+Instances              : 50
+Heuristic success rate : 1.0000
+OR-Tools success rate  : 1.0000
+Avg heuristic length   : 27.297947
+Avg OR-Tools length    : 16.579360
+Avg improvement        : 10.718587
+Total time (sec)       : 260.1643
+================================================================================ 
+ 
+================================================================================
+Cohort                 : cohorts/cohort_50TW_small.pt
+Heuristic              : ni
+Instances              : 50
+Heuristic success rate : 1.0000
+OR-Tools success rate  : 1.0000
+Avg heuristic length   : 27.297947
+Avg OR-Tools length    : 16.573580
+Avg improvement        : 10.724367
+Total time (sec)       : 309.8801
+================================================================================ 
+================================================================================
+Cohort                 : cohorts/cohort_50TW_small.pt
+Heuristic              : ri
+Instances              : 50
+Heuristic success rate : 1.0000
+OR-Tools success rate  : 1.0000
+Avg heuristic length   : 27.297947
+Avg OR-Tools length    : 16.584040
+Avg improvement        : 10.713907
+Total time (sec)       : 1149.4242
+================================================================================ 
+

@@ -1,0 +1,27 @@
+================================================================================
+Checkpoint             : checkpoints/vrptw20_best.pt
+Cohort                 : cohorts/cohort_20TW_small.pt
+Decode                 : greedy
+Beam size              : 1
+Instances              : 50
+DRL success rate       : 1.0000
+OR-Tools success rate  : 1.0000
+Avg DRL length         : 13.434999
+Avg OR-Tools length    : 8.441040
+Avg improvement        : 4.993959
+Total time (sec)       : 257.3558
+================================================================================
+
+================================================================================
+Checkpoint             : checkpoints/vrptw50_best.pt
+Cohort                 : cohorts/cohort_50TW_small.pt
+Decode                 : greedy
+Beam size              : 1
+Instances              : 50
+DRL success rate       : 1.0000
+OR-Tools success rate  : 1.0000
+Avg DRL length         : 27.539862
+Avg OR-Tools length    : 16.506660
+Avg improvement        : 11.033202
+Total time (sec)       : 262.7902
+================================================================================

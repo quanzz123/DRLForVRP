@@ -1,0 +1,89 @@
+python eval_heuristics_table2.py --method nn --cohort cohorts/cohort_20TW_small.pt --max_instances 50 --progress_every 5
+================================================================================
+Method                 : nn
+Cohort                 : cohorts/cohort_20TW_small.pt
+Problem                : vrptw
+Customers              : 20
+Instances              : 50
+Average tour length    : 12.356202
+Success rate           : 1.0000
+Deadlock rate          : 0.0000
+Average vehicle count  : 8.7200
+Total time (sec)       : 0.2686
+Time / instance (ms)   : 5.3721
+================================================================================
+python eval_heuristics_table2.py --method ni --cohort cohorts/cohort_20TW_small.pt --max_instances 50 --progress_every 5
+================================================================================
+Method                 : ni
+Cohort                 : cohorts/cohort_20TW_small.pt
+Problem                : vrptw
+Customers              : 20
+Instances              : 50
+Average tour length    : 12.210301
+Success rate           : 1.0000
+Deadlock rate          : 0.0000
+Average vehicle count  : 8.2600
+Total time (sec)       : 2.3388
+Time / instance (ms)   : 46.7752
+================================================================================
+python eval_heuristics_table2.py --method ri --cohort cohorts/cohort_20TW_small.pt --max_instances 50 --progress_every 5
+================================================================================
+Method                 : ri
+Cohort                 : cohorts/cohort_20TW_small.pt
+Problem                : vrptw
+Customers              : 20
+Instances              : 50
+Average tour length    : 12.101914
+Success rate           : 1.0000
+Deadlock rate          : 0.0000
+Average vehicle count  : 8.1600
+Total time (sec)       : 32.3126
+Time / instance (ms)   : 646.2520
+================================================================================
++
+=====================50 instance=======================================================
+
+
+python eval_heuristics_table2.py --method nn --cohort cohorts/cohort_50TW_small.pt --max_instances 50 --progress_every 5
+================================================================================
+Method                 : nn
+Cohort                 : cohorts/cohort_50TW_small.pt
+Problem                : vrptw
+Customers              : 50
+Instances              : 50
+Average tour length    : 27.297947
+Success rate           : 1.0000
+Deadlock rate          : 0.0000
+Average vehicle count  : 17.5400
+Total time (sec)       : 1.2977
+Time / instance (ms)   : 25.9538
+================================================================================
+python eval_heuristics_table2.py --method ni --cohort cohorts/cohort_50TW_small.pt --max_instances 50 --progress_every 5
+================================================================================
+Method                 : ni
+Cohort                 : cohorts/cohort_50TW_small.pt
+Problem                : vrptw
+Customers              : 50
+Instances              : 50
+Average tour length    : 27.297947
+Success rate           : 1.0000
+Deadlock rate          : 0.0000
+Average vehicle count  : 17.5400
+Total time (sec)       : 18.0562
+Time / instance (ms)   : 361.1238
+================================================================================
+
+python eval_heuristics_table2.py --method ri --cohort cohorts/cohort_50TW_small.pt --max_instances 50 --progress_every 5
+================================================================================
+Method                 : ri
+Cohort                 : cohorts/cohort_50TW_small.pt
+Problem                : vrptw
+Customers              : 50
+Instances              : 50
+Average tour length    : 27.297947
+Success rate           : 1.0000
+Deadlock rate          : 0.0000
+Average vehicle count  : 17.5400
+Total time (sec)       : 268.7421
+Time / instance (ms)   : 5374.8413
+================================================================================
